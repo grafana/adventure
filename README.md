@@ -251,3 +251,13 @@ Some universal commands include:
 Remember, the game is dynamic, and your choices can lead to different outcomes. Enjoy the adventure!
 
 <!-- INTERACTIVE page finish.md END -->
+
+## Contributing
+
+Community contributions are welcome! If you'd like to help improve Quest World:
+
+1. Fork this repository and create a branch for your change.
+2. Make your change and test it locally, for example by running the game with `docker compose up` or the Makefile targets in this repository.
+3. Open a pull request describing what you changed and why.
+
+Bug reports and ideas are also welcome as GitHub issues. Thank you for helping make the adventure better!
